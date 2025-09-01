@@ -36,7 +36,7 @@ Pasos para ejecutar el proyecto localmente:
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/tu-usuario/proyectoM3.git
+git clone https://github.com/a23pe/proyectoM3.git
 
 # Entrar al directorio
 cd proyectoM3
